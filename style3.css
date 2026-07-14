@@ -1,0 +1,14 @@
+div{
+    height: 400px;
+    width: 400px;
+    background-color: brown;
+    border: 5px solid balck;      /*border shorthand property in which width,style,color come in a sequence*/
+    border-radius: 20px;          /*round the corners of an element outer body edge */
+    padding: 10px 10px 10px 10px ; /*padding property*/
+    margin: 10px 20px;             /*margin property is outside the box*/
+}
+h1{
+    border: 5px solid brown;
+    border-radius: 10px;
+    padding: 10px 10px 10px 10px;
+}
